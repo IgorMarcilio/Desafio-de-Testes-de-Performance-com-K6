@@ -1,0 +1,7 @@
+[
+  { "email": "cliente1@ecommerce.local", "password": "password123" },
+  { "email": "cliente2@ecommerce.local", "password": "password123" },
+  { "email": "cliente3@ecommerce.local", "password": "password123" },
+  { "email": "cliente4@ecommerce.local", "password": "password123" },
+  { "email": "cliente5@ecommerce.local", "password": "password123" }
+]
